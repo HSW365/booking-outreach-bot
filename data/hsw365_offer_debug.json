@@ -2,79 +2,79 @@
   {
     "query": "auto repair shop",
     "status_code": 200,
-    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-26T19:10:06Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
-    "checked_at": "2026-12-26 19:11:58"
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.6\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:05"
   },
   {
     "query": "hair salon",
     "status_code": 200,
-    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.6\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-26T19:10:06Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
-    "checked_at": "2026-12-26 19:11:59"
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:07"
   },
   {
     "query": "nail salon",
     "status_code": 200,
-    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.6\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-26T19:10:06Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
-    "checked_at": "2026-12-26 19:12:01"
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:09"
   },
   {
     "query": "restaurant",
     "status_code": 200,
-    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.6\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-26T19:10:06Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
-    "checked_at": "2026-12-26 19:12:04"
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:11"
   },
   {
     "query": "plumber",
     "status_code": 200,
-    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-26T19:10:06Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
-    "checked_at": "2026-12-26 19:12:05"
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.6\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:13"
   },
   {
     "query": "electrician",
     "status_code": 200,
-    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-26T19:10:06Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
-    "checked_at": "2026-12-26 19:12:07"
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:14"
   },
   {
     "query": "landscaping company",
     "status_code": 200,
-    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-26T19:10:06Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
-    "checked_at": "2026-12-26 19:12:08"
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.6\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:16"
   },
   {
     "query": "dentist",
     "status_code": 200,
-    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-26T19:10:06Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
-    "checked_at": "2026-12-26 19:12:10"
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.6\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:17"
   },
   {
     "query": "real estate agent",
     "status_code": 200,
-    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-26T19:10:06Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
-    "checked_at": "2026-12-26 19:12:11"
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:19"
   },
   {
     "query": "law office",
     "status_code": 200,
-    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-26T19:10:06Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
-    "checked_at": "2026-12-26 19:12:13"
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.6\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:21"
   },
   {
     "query": "insurance agency",
     "status_code": 200,
-    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-26T19:10:06Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
-    "checked_at": "2026-12-26 19:12:15"
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.7\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:22"
   },
   {
     "query": "tax preparer",
     "status_code": 200,
-    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.6\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-26T19:10:06Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
-    "checked_at": "2026-12-26 19:12:16"
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.6\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:24"
   },
   {
     "query": "daycare center",
-    "status_code": 429,
-    "response_snippet": "# 429 Too Many Requests\n\nYou have exceeded the request quota of this Overpass API server.\n\n## What to do\n\nWait before sending further requests, and retry using exponential backoff.\n\n## For heavy or automated use\n\nThis public endpoint is intended for browser-based and human-operated tools.\nFor automa",
-    "checked_at": "2026-12-26 19:12:18"
+    "status_code": 200,
+    "response_snippet": "{\n  \"version\": 0.6,\n  \"generator\": \"Overpass API via overpass-rust v.0.3.6\",\n  \"osm3s\": {\n    \"timestamp_osm_base\": \"2026-12-27T19:16:11Z\",\n    \"copyright\": \"The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.\"\n  },\n  \"elements\": [\n\n{\n  \"type\": \"n",
+    "checked_at": "2026-12-27 19:17:25"
   }
 ]
